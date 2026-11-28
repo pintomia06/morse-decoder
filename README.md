@@ -36,7 +36,7 @@ No external Python libraries are required.
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/yourusername/morse-decoder.git
+   git clone https://github.com/pintomia06/morse-decoder.git
    ```
 
 2. Navigate to the project directory:
@@ -104,6 +104,7 @@ morse-decoder/
 ├── gui.py
 ├── morse.py
 ├── README.md
+├── .gitignore
 └── images/
     ├── encoder.png
     └── decoder.png
