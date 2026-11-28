@@ -105,8 +105,8 @@ morse-decoder/
 ├── morse.py
 ├── README.md
 └── images/
-    ├── encode.png
-    └── decode.png
+    ├── encoder.png
+    └── decoder.png
 ```
 
 ## Customization
