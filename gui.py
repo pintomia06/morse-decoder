@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Mon Jul  6 00:10:08 2026
-
-@author: pinto
-"""
 
 import tkinter as tk
 from morse import to_morse, from_morse, get_path
