@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Sun May  3 22:19:25 2026
-
-@author: pinto
-"""
 
 MORSE_TREE = {"letter": None,
               ".": {"letter": "E",
